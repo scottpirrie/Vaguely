@@ -1,0 +1,121 @@
+[
+  {
+    "date": "2026-12-14",
+    "questions": [
+      {
+        "text": "What is the name of the capital city of Australia?",
+        "answer": "canberra"
+      },
+      {
+        "text": "Which planet in our solar system has the shortest day?",
+        "answer": "jupiter"
+      },
+      {
+        "text": "Which metal is represented by the symbol Fe in chemistry?",
+        "answer": "iron"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "questions": [
+      {
+        "text": "Which of the earth's oceans is the largest by area?",
+        "answer": "pacific"
+      },
+      {
+        "text": "Which artist painted the famous ceiling of the Sistine Chapel?",
+        "answer": "michelangelo"
+      },
+      {
+        "text": "Which gas do plants release into the air during photosynthesis?",
+        "answer": "oxygen"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "questions": [
+      {
+        "text": "What is the name of the fairy in Peter Pan?",
+        "answer": "tinker bell"
+      },
+      {
+        "text": "What is the hardest naturally occurring substance found on Earth?",
+        "answer": "diamond"
+      },
+      {
+        "text": "Which country gifted the United States the Statue of Liberty?",
+        "answer": "france"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "questions": [
+      {
+        "text": "Which bird is widely used as a symbol of peace?",
+        "answer": "dove"
+      },
+      {
+        "text": "In which country were the first modern Olympic Games held?",
+        "answer": "greece"
+      },
+      {
+        "text": "What sweet liquid do bees collect from flowers for honey?",
+        "answer": "nectar"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "questions": [
+      {
+        "text": "Who lead the French army at the battle of Waterloo?",
+        "answer": "napoleon"
+      },
+      {
+        "text": "Which is the longest bone found in the human body?",
+        "answer": "femur"
+      },
+      {
+        "text": "Which famous ship sank after hitting an iceberg in 1912?",
+        "answer": "titanic"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "questions": [
+      {
+        "text": "Which is the largest hot desert found anywhere on Earth?",
+        "answer": "sahara"
+      },
+      {
+        "text": "Which Italian city is famous for its canals and gondolas?",
+        "answer": "venice"
+      },
+      {
+        "text": "Which Shakespeare play is about a Danish prince seeking revenge?",
+        "answer": "hamlet"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "questions": [
+      {
+        "text": "Which Christmas plant are people traditionally meant to kiss under?",
+        "answer": "mistletoe"
+      },
+      {
+        "text": "What is the name of the galaxy that contains Earth?",
+        "answer": "milky way"
+      },
+      {
+        "text": "Which famous reindeer is known for his glowing red nose?",
+        "answer": "rudolph"
+      }
+    ]
+  }
+]
